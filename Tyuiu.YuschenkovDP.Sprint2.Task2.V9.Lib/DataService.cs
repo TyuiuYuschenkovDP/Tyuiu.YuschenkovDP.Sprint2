@@ -1,7 +1,10 @@
-﻿namespace Tyuiu.YuschenkovDP.Sprint2.Task2.V9.Lib
+﻿using tyuiu.cources.programming.interfaces.Sprint2;
+
+namespace Tyuiu.YuschenkovDP.Sprint2.Task2.V9.Lib
 {
-    public class DataService
+    public class DataService : ISprint2Task2V9
     {
+        
         public bool CheckDotInShadedArea(int x, int y)
         {
             bool res = false;
