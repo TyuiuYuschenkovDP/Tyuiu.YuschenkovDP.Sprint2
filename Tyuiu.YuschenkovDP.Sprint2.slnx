@@ -1,0 +1,38 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task0.V18.Lib/Tyuiu.YuschenkovDP.Sprint2.Task0.V18.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task0.V18.Test/Tyuiu.YuschenkovDP.Sprint2.Task0.V18.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task0.V18/Tyuiu.YuschenkovDP.Sprint2.Task0.V18.csproj" />
+  </Folder>
+  <Folder Name="/Task1/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Lib/Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Test/Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task1.V9/Tyuiu.YuschenkovDP.Sprint2.Task1.V9.csproj" />
+  </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task2.V9.Lib/Tyuiu.YuschenkovDP.Sprint2.Task2.V9.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task2.V9.Test/Tyuiu.YuschenkovDP.Sprint2.Task2.V9.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task2.V9/Tyuiu.YuschenkovDP.Sprint2.Task2.V9.csproj" />
+  </Folder>
+  <Folder Name="/Task3/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task3.V27.Lib/Tyuiu.YuschenkovDP.Sprint2.Task3.V27.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task3.V27.Test/Tyuiu.YuschenkovDP.Sprint2.Task3.V27.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task3.V27/Tyuiu.YuschenkovDP.Sprint2.Task3.V27.csproj" />
+  </Folder>
+  <Folder Name="/Task4/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task4.V5.Lib/Tyuiu.YuschenkovDP.Sprint2.Task4.V5.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task4.V5.Test/Tyuiu.YuschenkovDP.Sprint2.Task4.V5.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task4.V5/Tyuiu.YuschenkovDP.Sprint2.Task4.V5.csproj" />
+  </Folder>
+  <Folder Name="/Task5/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task5.V9.Lib/Tyuiu.YuschenkovDP.Sprint2.Task5.V9.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task5.V9.Test/Tyuiu.YuschenkovDP.Sprint2.Task5.V9.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task5.V9/Tyuiu.YuschenkovDP.Sprint2.Task5.V9.csproj" />
+  </Folder>
+  <Folder Name="/Task6/">
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task6.V11.Lib/Tyuiu.YuschenkovDP.Sprint2.Task6.V11.Lib.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task6.V11.Test/Tyuiu.YuschenkovDP.Sprint2.Task6.V11.Test.csproj" />
+    <Project Path="Tyuiu.YuschenkovDP.Sprint2.Task6.V11/Tyuiu.YuschenkovDP.Sprint2.Task6.V11.csproj" />
+  </Folder>
+  <Folder Name="/Task7/" />
+</Solution>
