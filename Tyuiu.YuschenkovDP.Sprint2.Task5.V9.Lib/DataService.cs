@@ -1,7 +1,11 @@
-﻿namespace Tyuiu.YuschenkovDP.Sprint2.Task5.V9.Lib
+﻿using tyuiu.cources.programming.interfaces.Sprint2;
+
+namespace Tyuiu.YuschenkovDP.Sprint2.Task5.V9.Lib
 {
-    public class DataService
+    public class DataService : ISprint2Task5V9
     {
+        
+
         public string FindDateOfNextDay(int m, int n)
         {
             int daysInMonth;
