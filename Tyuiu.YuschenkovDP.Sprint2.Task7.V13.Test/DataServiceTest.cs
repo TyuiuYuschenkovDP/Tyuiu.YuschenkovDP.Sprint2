@@ -18,3 +18,5 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task7.V13.Test
 
             Assert.AreEqual(wait, res);
         }
+    }
+}
