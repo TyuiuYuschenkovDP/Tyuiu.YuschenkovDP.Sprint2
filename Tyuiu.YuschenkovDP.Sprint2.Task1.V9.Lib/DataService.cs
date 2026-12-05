@@ -1,8 +1,10 @@
-﻿namespace Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Lib
+﻿using tyuiu.cources.programming.interfaces.Sprint2;
+
+namespace Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Lib
 {
-    public class DataService
+    public class DataService : ISprint2Task1V9
     {
-        public bool[] GetCompareOperations(int a, int b, int c, int d)
+        public bool[] GetLogicOperations(int a, int b, int c, int d)
         {
             bool[] res = new bool[6];
 
@@ -15,6 +17,8 @@
 
             return res;
         }
+
+        
     }
 }
 

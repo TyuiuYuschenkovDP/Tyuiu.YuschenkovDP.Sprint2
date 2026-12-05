@@ -16,7 +16,7 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task1.V9.Test
             int c = 174;
             int d = 478;
 
-            bool[] res = ds.GetCompareOperations(a, b, c, d);
+            bool[] res = ds.GetLogicOperations(a, b, c, d);
             bool[] wait = new bool[6] { false, false, true, false, true, false };
 
             CollectionAssert.AreEqual(wait, res);

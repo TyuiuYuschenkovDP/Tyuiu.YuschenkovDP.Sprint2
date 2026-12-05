@@ -39,7 +39,7 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task1.V9
             Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
             Console.WriteLine("***************************************************************************");
 
-            bool[] res = ds.GetCompareOperations(a, b, c, d);
+            bool[] res = ds.GetLogicOperations(a, b, c, d);
 
             for (int i = 0; i < res.Length; i++)
             {
