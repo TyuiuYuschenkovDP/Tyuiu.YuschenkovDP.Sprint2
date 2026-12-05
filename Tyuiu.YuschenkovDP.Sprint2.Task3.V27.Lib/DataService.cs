@@ -14,7 +14,7 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task3.V27.Lib
 
             if (x > 0)
             {
-                y = Math.Pow(x * ((x + 1) / (Math.Sin(Math.Pow(x, 2)) + x - 0.5)), x);
+                y = x * Math.Pow(((x + 1) / (Math.Sin(Math.Pow(x, 2)) + x - 0.5)), x);
             }
             else
             {
