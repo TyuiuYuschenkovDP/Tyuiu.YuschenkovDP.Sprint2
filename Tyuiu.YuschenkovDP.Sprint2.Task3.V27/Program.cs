@@ -9,13 +9,13 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task3.V27
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | АСОИУб-26-1";
+            Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #2                                                               *");
             Console.WriteLine("* Тема: Вложенные операторы if - else                                     *");
             Console.WriteLine("* Задание #3                                                              *");
             Console.WriteLine("* Вариант #27                                                             *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-26-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Написать программу, которая вычисляет требуемое значение функции Y с    *");

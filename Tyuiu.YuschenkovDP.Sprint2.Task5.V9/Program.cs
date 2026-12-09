@@ -9,13 +9,13 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task5.V9
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | АСОИУб-26-1";
+            Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #2                                                               *");
             Console.WriteLine("* Тема: Оператор switch                                                   *");
             Console.WriteLine("* Задание #5                                                              *");
             Console.WriteLine("* Вариант #9                                                              *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-26-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дата некоторого дня характеризуется двумя натуральными числами: m         *");

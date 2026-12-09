@@ -9,13 +9,13 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task0.V18
             {
                 DataService ds = new DataService();
 
-                Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | АСОиУб-26-1";
+                Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
                 Console.WriteLine("***************************************************************************");
                 Console.WriteLine("* Спринт #2                                                               *");
                 Console.WriteLine("* Тема: Операции сравнения                                                *");
                 Console.WriteLine("* Задание #0                                                              *");
                 Console.WriteLine("* Вариант #18                                                             *");
-                Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОиУб-26-1                                   *");
+                Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
                 Console.WriteLine("***************************************************************************");
                 Console.WriteLine("* УСЛОВИЕ:                                                                *");
                 Console.WriteLine("* Написать программу из операций сравнений (==, !=, <, >, <=, >=,         *");

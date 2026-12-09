@@ -9,13 +9,13 @@ namespace Tyuiu.YuschenkovDP.Sprint2.Task6.V11
         {
             DataService ds = new DataService();
 
-            Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | АСОИУб-26-1";
+            Console.Title = "Спринт #2 | Выполнил: Ющенков Д. П. | ПКТб-26-1";
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* Спринт #2                                                               *");
             Console.WriteLine("* Тема: Получение результата из switch                                    *");
             Console.WriteLine("* Задание #6                                                              *");
             Console.WriteLine("* Вариант #11                                                             *");
-            Console.WriteLine("* Выполнил: Ющенков Д. П. | АСОИУб-26-1                                   *");
+            Console.WriteLine("* Выполнил: Ющенков Д. П. | ПКТб-26-1                                     *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* УСЛОВИЕ:                                                                *");
             Console.WriteLine("* Дата некоторого дня характеризуется тремя натуральными числами: g (год),  *");
